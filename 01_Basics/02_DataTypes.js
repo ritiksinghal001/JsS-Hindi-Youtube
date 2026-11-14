@@ -21,6 +21,10 @@ let isLoggedIn = false
 // null - standalone value | representation of empty value 
 // undefined - standalone value
 // symbol - unique and cannot be changed
+// let id1 = Symbol("id");
+// let id2 = Symbol("id");
+
+// console.log(id1 === id2); // false
 
 // OBJECT 
 

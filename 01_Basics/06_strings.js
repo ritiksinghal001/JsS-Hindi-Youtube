@@ -8,8 +8,9 @@ const repoCount = 50
 // console.log(`Hello my name is ${name} and my repo count is ${repoCount}`) 
 
 const gameName = new String('Ritiksh') // this is a string object and not a primitive string. It is not recommended to use string objects(key value pairs).
+console.log(typeof gameName)
 
-// console.log(gameName[0])
+console.log(gameName[0])
 
 // console.log(gameName.__proto__) // this is the prototype of the string object. It contains all the methods and properties of the string object.
 
@@ -21,7 +22,7 @@ const gameName = new String('Ritiksh') // this is a string object and not a prim
 
 const newString = gameName.substring(0, 3)// this will return the substring from index 0 to index 3 (not including index 3)
 
-console.log(newString)
+// console.log(newString)
 
 const anotherString = gameName.slice(-7, 3) // this will return the substring from index 0 to index 3 (not including index 3)
 
@@ -32,14 +33,14 @@ console.log(anotherString)
 
 const newStringOne = "   ritik    ";
 
-console.log(newStringOne.trim()) // this will remove the white spaces from the start and end of the string.
+// console.log(newStringOne.trim()) // this will remove the white spaces from the start and end of the string.
 
 
 const url = "https://www.youtube.com/riti%20ksharma"
 
-console.log(url.replace("%20", '-')) // this will replace the %20 with - in the url
-console.log(url.includes("youtube"))
+// console.log(url.replace("%20", '-')) // this will replace the %20 with - in the url
+// console.log(url.includes("youtube")
 
 
-con(gameName.split('')) // this will split the string into an array of characters
-console.log(gameName)
+// console.log(gameName.split('')) // this will split the string into an array of characters
+// console.log(gameName)

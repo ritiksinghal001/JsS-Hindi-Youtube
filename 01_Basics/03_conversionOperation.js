@@ -17,7 +17,7 @@
 // when the value is not a number then it will return NaN
 
 // null => 0
-// undefined => NaN
+// undefined => NaN (not a number)
 // true => 1 ; false => 0
 
 // let isLoggedIn = 1;
@@ -37,8 +37,8 @@
 
 //===========================OPERATIONS=============================
 
-let value = 3
-let negValue = -value;
+// let value = 3
+// let negValue = -value;
 // console.log(negValue)
 // console.log(typeof negValue)
 
@@ -55,12 +55,12 @@ let negValue = -value;
 
 // console.log(1 + 2 + "2")// if string is in the last then it will add the numbers first and then concatenate them with the string
 
-// console.log(1 - "2")
-// console.log("2" - 3);
-// console.log("1" - 2)
-// console.log("1" * 2)
-// console.log("1" / 2)
+console.log(1 - "2")
+console.log("2" - 3);
+console.log("1" - 2)
+console.log("1" * 2)
+console.log("1" / 2)
 
-// console.log(+true) // 1
-// console.log(+false) // 0
-// console.log(+"") // 0
+console.log(+true) // 1
+console.log(+false) // 0
+console.log(+"") // 0
